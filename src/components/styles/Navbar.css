@@ -1,0 +1,109 @@
+.header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  max-width: 980px;
+  width: min(94vw, 980px);
+  padding: 12px 18px;
+  margin-bottom: -80px;
+  box-sizing: border-box;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  z-index: 9999;
+  background: rgba(8, 8, 8, 0.38);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 122, 26, 0.12);
+  border-radius: 999px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.22);
+  margin-top: 12px;
+  gap: 12px;
+}
+.header ul {
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  column-gap: 20px;
+  row-gap: 6px;
+  align-items: end;
+  justify-self: end;
+}
+.header ul li {
+  margin-left: 0px;
+  letter-spacing: 0.8px;
+  color: #ccc;
+  font-weight: 600;
+  cursor: pointer;
+}
+.header ul li a {
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+.header ul li a:hover {
+  color: var(--accentColor);
+  transform: translateY(-1px);
+}
+.navbar-connect {
+  justify-self: center;
+  display: none;
+  font-size: 13px;
+  letter-spacing: 0.8px;
+  font-weight: 500;
+  color: #f8e7d7;
+  transition: color 0.25s ease;
+  white-space: nowrap;
+}
+.navbar-connect:hover {
+  color: var(--accentColor);
+}
+.navbar-title {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+  color: #fff;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+.navbar-title:hover {
+  color: var(--accentColor);
+  transform: scale(1.04);
+}
+@media only screen and (min-width: 500px) {
+  .header {
+    padding: 14px 20px;
+  }
+  .header ul {
+    flex-direction: row;
+    align-items: center;
+    font-size: 14px;
+  }
+  .header ul li {
+    color: #eae5ec;
+  }
+  .navbar-title {
+    font-size: 16px;
+  }
+}
+@media only screen and (min-width: 900px) {
+  .navbar-connect {
+    display: block;
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .header {
+    padding: 14px 24px;
+  }
+  .header ul {
+    column-gap: 80px;
+    font-size: 16px;
+  }
+  .navbar-connect {
+    font-size: 16px;
+  }
+  .navbar-title {
+    font-size: 18px;
+  }
+}
