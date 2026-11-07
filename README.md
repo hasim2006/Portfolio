@@ -1,4 +1,4 @@
-# 🌌 Mohammad Hasim — Futuristic 3D Interactive Portfolio
+# Mohammad Hasim — Futuristic 3D Interactive Portfolio
 
 <div align="center">
 
@@ -20,36 +20,36 @@
   A state-of-the-art, cyberpunk-inspired 3D developer portfolio engineered with <b>React 18</b>, <b>TypeScript</b>, <b>Three.js</b>, and <b>GSAP</b>. Features real-time 3D character interactions, bone-driven mouse tracking, interactive in-browser AI chess arena, physics simulations, and smooth momentum scrolling.
 </p>
 
-🔗 **Live Website:** [https://portfolio-website-main-livid-theta.vercel.app/](https://portfolio-website-main-livid-theta.vercel.app/)
+ **Live Website:** [https://portfolio-website-main-livid-theta.vercel.app/](https://portfolio-website-main-livid-theta.vercel.app/)
 
 </div>
 
 ---
 
-## 🌟 Highlights & Key Features
+## Highlights & Key Features
 
-### 🤖 1. Interactive 3D Cyberpunk Character
+### 1. Interactive 3D Cyberpunk Character
 - **Real-Time Bone Manipulation & Inverse Kinematics:** The 3D character dynamically tracks user cursor movements across the screen with smooth head and torso rotations.
 - **Draco Compression & HDR Lighting:** Ultra-fast 3D model delivery utilizing Google's Draco decoder (`draco_decoder.wasm`) and photorealistic image-based HDR environment lighting (`char_enviorment.hdr`).
 - **Encrypted Model Decryption (`decrypt.ts`):** Custom client-side model decryption and cyber-mesh wireframe initialization shaders.
 
-### ♟️ 2. Play Arena (`/play`) — AI Chess & Physics Sandbox
+### ️ 2. Play Arena (`/play`) — AI Chess & Physics Sandbox
 - **In-Browser AI Chess:** Challenge the embedded **RedxChess / Stockfish Engine** rated at **3640 ELO** with WebAssembly (`redoxchess.wasm`) move calculation directly inside the browser.
 - **AI Persona Assistant:** Interactive conversational companion powered by Groq LLM API (`llama-3.3-70b-versatile`) with context-aware responses and offline persona fallbacks.
 - **3D Physics Playground:** Dynamic rigid-body physics powered by `@react-three/rapier` and `@react-three/cannon`.
 
-### 🎬 3. Cinematic Motion & Scroll Architecture
+### 3. Cinematic Motion & Scroll Architecture
 - **Smooth Momentum Scrolling:** Implemented with **Lenis Scroll** for butter-smooth 60+ FPS navigation across all devices.
 - **GSAP ScrollTrigger Timelines:** Custom character-by-character split-text reveal effects, section fade-ins, magnetic buttons, and parallax image transitions.
 - **Dynamic Magnetic Cursor:** Interactive custom cursor with fluid velocity scaling and context-aware hover animations.
 
-### ⚡ 4. Full-Stack Serverless Edge Functions
+### 4. Full-Stack Serverless Edge Functions
 - **Vercel Edge API (`/api/chat.js`):** Lightweight streaming chat endpoint communicating with high-performance Groq Cloud LLaMA 3.3 models.
 - **Vercel Analytics & Speed Insights:** Built-in real-time Core Web Vitals and user telemetry tracking.
 
 ---
 
-## 🚀 Featured Projects Showcase
+## Featured Projects Showcase
 
 | Project | Category | Tech Stack | Description |
 | :--- | :--- | :--- | :--- |
@@ -64,7 +64,7 @@
 
 ---
 
-## 🛠️ Technology Stack
+## ️ Technology Stack
 
 ```
 Frontend Architecture       : React 18, TypeScript, Vite 5, React Router DOM 7
@@ -80,7 +80,7 @@ Deployment & Cloud          : Vercel Serverless Functions, Edge Rewrites
 
 ---
 
-## 📂 Project Architecture
+## Project Architecture
 
 ```plaintext
 portfolio-website-main/
@@ -129,7 +129,7 @@ portfolio-website-main/
 
 ---
 
-## ⚡ Getting Started & Local Development
+## Getting Started & Local Development
 
 Follow these instructions to set up the project locally on your machine.
 
@@ -169,7 +169,7 @@ Open your browser and navigate to `http://localhost:5173`.
 
 ---
 
-## 🏗️ Building for Production
+## ️ Building for Production
 
 To create an optimized production build:
 
@@ -186,7 +186,7 @@ npm run preview
 
 ---
 
-## 🌐 Deployment to Vercel
+## Deployment to Vercel
 
 This repository is optimized for deployment on [Vercel](https://vercel.com/):
 
@@ -206,22 +206,22 @@ The custom `vercel.json` ensures:
 
 ---
 
-## 👨‍💻 About Mohammad Hasim
+## ‍ About Mohammad Hasim
 
 **Mohammad Hasim** is an AI Engineer and Full-Stack Developer based in Madhya Pradesh, India. Specializing in intelligent systems, machine learning, autonomous agents, and next-generation interactive web experiences.
 
-- 🌐 **Live Portfolio:** [portfolio-website-main-livid-theta.vercel.app](https://portfolio-website-main-livid-theta.vercel.app/)
-- 💻 **GitHub:** [@hasim2006](https://github.com/hasim2006)
-- 💼 **LinkedIn:** [Mohammad Hasim](https://www.linkedin.com/in/mohammad-hasim-9992423a0)
-- 🐦 **X (Twitter):** [@red_1_ul](https://x.com/red_1_ul)
-- 📧 **Email:** [hasimsaudagar3@gmail.com](mailto:hasimsaudagar3@gmail.com)
+- **Live Portfolio:** [portfolio-website-main-livid-theta.vercel.app](https://portfolio-website-main-livid-theta.vercel.app/)
+- **GitHub:** [@hasim2006](https://github.com/hasim2006)
+- **LinkedIn:** [Mohammad Hasim](https://www.linkedin.com/in/mohammad-hasim-9992423a0)
+- **X (Twitter):** [@red_1_ul](https://x.com/red_1_ul)
+- **Email:** [hasimsaudagar3@gmail.com](mailto:hasimsaudagar3@gmail.com)
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the [MIT License](https://github.com/hasim2006/Portfolio/blob/main/LICENSE) — see the LICENSE file for details.
 
 <div align="center">
-  <sub>Designed & Developed with 💜 by <b>Mohammad Hasim</b></sub>
+  <sub>Designed & Developed with  by <b>Mohammad Hasim</b></sub>
 </div>
