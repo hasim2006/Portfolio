@@ -43,7 +43,7 @@
                             "terser":  "^5.46.0",
                             "typescript":  "^5.5.3",
                             "typescript-eslint":  "^8.0.1",
-                            "vite":  "^5.4.1"
+                            "vite":  "^8.3.8"
                         },
     "description":  "Futuristic 3D Cyberpunk Portfolio engineered with React 18, TypeScript, Three.js, and GSAP",
     "author":  "Mohammad Hasim \u003chasimsaudagar3@gmail.com\u003e",
