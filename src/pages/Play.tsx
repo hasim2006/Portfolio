@@ -128,6 +128,7 @@ const Play = () => {
         setEngineThinking(false);
       }, 12);
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [game]);
 
   const getPieceAt = (square: Square): { type: PieceSymbol; color: Color } | null => {
