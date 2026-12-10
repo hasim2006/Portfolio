@@ -20,8 +20,8 @@ const KNOWLEDGE_BASE: PersonaResponse[] = [
     keywords: ["who are you", "introduce", "about you", "yourself", "tell me about yourself", "who is hasim"],
     patterns: [/(who are you|introduce yourself|tell me about (yourself|you)|what do you do)/i],
     responses: [
-      `I am Mohammad Hasim, an Engineering Student and passionate AI & Cybersecurity Developer from Madhya Pradesh. I'm currently studying at JAIN (Deemed-to-be University). I build intelligent systems, predictive cyber defense platforms like PhantomGrid, and full-stack web applications. 🚀`,
-      `I'm Mohammad Hasim — an AI & Full-Stack Developer with a strong focus on Cybersecurity and Machine Learning. I love developing autonomous AI systems, neural networks, and chess engines! Feel free to explore my projects here. ✨`
+      `I am Mohammad Hasim, a B.Tech Engineering student at JAIN (Deemed-to-be University) in Bengaluru, specializing in AI, Cybersecurity, and Full-Stack Systems. I build predictive cyber defense world models (PhantomGrid), deep intrusion detectors (Threatora), elliptic-curve auth backends (TORUS Verifier), YOLOv8+OCR vision pipelines (VisionExtract), and 3D full-stack web apps. 🚀`,
+      `I'm Mohammad Hasim — an AI & Full-Stack Developer based in Bengaluru, focusing on PyTorch world models, computer vision, cybersecurity, and scalable web applications. Feel free to explore my work! ✨`
     ]
   },
   {
@@ -36,16 +36,16 @@ const KNOWLEDGE_BASE: PersonaResponse[] = [
     keywords: ["project", "projects", "work", "portfolio", "built", "apps"],
     patterns: [/(what projects|your projects|tell me about your projects|show me projects)/i],
     responses: [
-      `Here are some of my key projects:\n\n1. 🛡️ **PhantomGrid** - World Model-Driven Predictive Cyber Defense System (SIH 26153)\n2. ♟️ **RedxChess** - High-performance chess engine with 3640 ELO\n3. 🔍 **UNSW-NB15 Intrusion Detection** - ML pipeline for network threat detection\n4. 👁️ **Drishti** - Intelligent conversational AI assistant\n5. ⛓️ **VoteChain** - Blockchain decentralized voting system\n\nYou can explore all of them in the Work section on my website!`,
-      `I've built several exciting projects spanning AI, Cybersecurity, and Web Development — including **PhantomGrid** (Predictive Cyber Defense), **RedxChess** (3640 ELO chess engine), and **UNSW-NB15 Intrusion Detection**. Which one would you like to hear more about? 😊`
+      `Here are some of my flagship GitHub projects:\n\n1. 🛡️ **PhantomGrid (SIH 26153)** — Predictive Cyber Defense World Model (PyTorch)\n2. 🧠 **Threatora** — Hybrid CapsNet + GNN + XGBoost Intrusion Detection\n3. 🔐 **TORUS Verifier** — Ring-Learning Cryptographic Auth FastAPI Backend\n4. 👁️ **VisionExtract** — Real-Time YOLOv8 + EasyOCR Multimodal Pipeline\n5. 📍 **LockPoint & GeoFlux** — Spatial 3D Alignment & Route Animation`,
+      `I've built open-source systems spanning Cybersecurity (**PhantomGrid**, **Threatora**, **IntrusionX**, **TORUS Verifier**), Computer Vision (**VisionExtract**), and Full-Stack Engineering (**LockPoint**, **GeoFlux**, **SmartCV Screening**). Which one would you like to hear more about? 😊`
     ]
   },
   {
-    keywords: ["chess", "elo", "redxchess", "rating", "play chess", "game"],
-    patterns: [/(chess|redxchess|elo|rating|grandmaster)/i],
+    keywords: ["chess", "elo", "play chess", "game"],
+    patterns: [/(chess|elo|rating)/i],
     responses: [
-      `I love chess! ♟️ In fact, I developed **RedxChess**, a custom high-performance chess engine rated at 3640 ELO using neural network evaluations and bitboard move generation. You can even play against it right here on this page!`,
-      `Chess is both my hobby and an inspiration for algorithmic optimization. My chess engine RedxChess is rated 3640 ELO. Want to try a match on the board next to us? 😉`
+      `I enjoy algorithmic strategy games like chess! You can play an interactive match right here in the Play Arena powered by an embedded WASM engine.`,
+      `Chess is a great sandbox for search heuristics and evaluation functions. Try a match on the interactive board next to us! 😉`
     ]
   },
   {

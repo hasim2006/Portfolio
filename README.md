@@ -33,9 +33,9 @@
 - **Draco Compression & HDR Lighting:** Ultra-fast 3D model delivery utilizing Google's Draco decoder (`draco_decoder.wasm`) and photorealistic image-based HDR environment lighting (`char_enviorment.hdr`).
 - **Encrypted Model Decryption (`decrypt.ts`):** Custom client-side model decryption and cyber-mesh wireframe initialization shaders.
 
-### ️ 2. Play Arena (`/play`) — AI Chess & Physics Sandbox
-- **In-Browser AI Chess:** Challenge the embedded **RedxChess / Stockfish Engine** rated at **3640 ELO** with WebAssembly (`redoxchess.wasm`) move calculation directly inside the browser.
-- **AI Persona Assistant:** Interactive conversational companion powered by Groq LLM API (`llama-3.3-70b-versatile`) with context-aware responses and offline persona fallbacks.
+### 2. Play Arena (`/play`) — AI Chess & Sandbox
+- **In-Browser AI Chess:** Interactive browser chess experience powered by `chess.js` and local WebAssembly search.
+- **AI Persona Assistant:** Interactive conversational companion backed by Groq API (`llama-3.3-70b-versatile`) with context-aware responses and offline persona fallbacks.
 - **3D Physics Playground:** Dynamic rigid-body physics powered by `@react-three/rapier` and `@react-three/cannon`.
 
 ### 3. Cinematic Motion & Scroll Architecture
@@ -53,14 +53,14 @@
 
 | Project | Category | Tech Stack | Description |
 | :--- | :--- | :--- | :--- |
-| **Drishti** | AI / LLM | Python, PyTorch, Transformers, FastAPI, React, MongoDB | Intelligent conversational AI chatbot powered by a custom LLM with Hindi & multilingual support. |
-| **VoteChain** | Blockchain / Web3 | Solidity, Web3.js, React, Ethereum, IPFS, MetaMask | Decentralized, tamper-proof voting system with real-time on-chain tally verification. |
-| **RedxChess** | AI / Game Engine | Python, C++, Neural Networks, Bitboards, UCI Protocol | Super-grandmaster level chess engine rated **3640 ELO** with bitboard optimizations. |
-| **EIE (Earthquake Estimator)** | IoT / Hardware | Arduino, C++, Seismic Sensors, Python, ML, React | Hardware-integrated IoT early warning system that predicts seismic waves before impact. |
-| **GameKroy** | Full Stack | React, Node.js, Express, MongoDB, Stripe, TailwindCSS | High-performance gaming e-commerce platform with secure checkout and admin dashboard. |
-| **Floodhub** | AI / Climate | Python, TensorFlow, Pandas, FastAPI, React, GIS | Hydrological machine learning model predicting river floods using real-time weather data. |
-| **Phoenix** | AI Assistant | Python, Speech Recognition, PyAutoGUI, OpenAI API | JARVIS-style voice-activated desktop assistant automating OS tasks and workflows. |
-| **HekTools** | Cybersecurity | Kotlin, Android SDK, Firebase, Python, Encryption | Android device telemetry and security research toolkit for penetration testing. |
+| **PhantomGrid (SIH 26153)** | AI / Cyber Defense | Python, PyTorch, LSTM World Model, MITRE ATT&CK, Streamlit | Temporal network transition modeling for K-step forward threat rollout and gradient saliency XAI. |
+| **Threatora** | Deep Learning / IDS | Python, PyTorch, CapsNet, Graph Transformer, XGBoost, SHAP | Hybrid network intrusion detection pipeline with multi-architecture evaluation and SHAP attribution. |
+| **TORUS Verifier** | Security / FastAPI | Python, FastAPI, ECC, Redis, SQLAlchemy, Prometheus | Challenge-response ring authentication service with Redis replay prevention and telemetry. |
+| **VisionExtract** | Computer Vision / OCR | Python, YOLOv8, EasyOCR, OpenCV, FastAPI WebSockets | Real-time detection, tracking, and spatial OCR pipeline streaming over WebSockets. |
+| **LockPoint (RoomTrace)** | Spatial 3D / Full Stack | TypeScript, Next.js 15, Fastify, Umeyama/RANSAC, JWT | Multi-tenant 3D indoor room alignment and spatial change audit monorepo. |
+| **GeoFlux** | 3D WebGL / Maps | JavaScript, Vite, WebGL Canvas, Google Maps API | Interactive geospatial route animation studio and video timeline exporter. |
+| **IntrusionX** | XAI / Network Security | Python, PyTorch (CNN/LSTM/Transformer), Scapy, SHAP, LIME | Comparative deep learning IDS studio with safe weight loading and flow inspection. |
+| **SmartCV Screening AI** | Full Stack / NLP | React 19, TypeScript, Vite 6, Express, Zod, Gemini API | Rubric-based ATS evaluation and candidate-matching analytics workbench. |
 
 ---
 
@@ -208,12 +208,11 @@ The custom `vercel.json` ensures:
 
 ## ‍ About Mohammad Hasim
 
-**Mohammad Hasim** is an AI Engineer and Full-Stack Developer based in Madhya Pradesh, India. Specializing in intelligent systems, machine learning, autonomous agents, and next-generation interactive web experiences.
+**Mohammad Hasim** is an AI Engineer and Full-Stack Developer based in Bengaluru, India. Specializing in intelligent systems, machine learning, autonomous agents, and next-generation interactive web experiences.
 
 - **Live Portfolio:** [portfolio-website-main-livid-theta.vercel.app](https://portfolio-website-main-livid-theta.vercel.app/)
 - **GitHub:** [@hasim2006](https://github.com/hasim2006)
 - **LinkedIn:** [Mohammad Hasim](https://www.linkedin.com/in/mohammad-hasim-9992423a0)
-- **X (Twitter):** [@red_1_ul](https://x.com/red_1_ul)
 - **Email:** [hasimsaudagar3@gmail.com](mailto:hasimsaudagar3@gmail.com)
 
 ---

@@ -10,27 +10,33 @@ const Loading = ({ percent }: { percent: number }) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [clicked, setClicked] = useState(false);
 
-  if (percent >= 100) {
-    setTimeout(() => {
-      setLoaded(true);
-      setTimeout(() => {
-        setIsLoaded(true);
-      }, 1000);
-    }, 600);
-  }
+  useEffect(() => {
+    if (percent < 100) return;
+    const t1 = window.setTimeout(() => setLoaded(true), 250);
+    const t2 = window.setTimeout(() => setIsLoaded(true), 550);
+    return () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+    };
+  }, [percent]);
 
   useEffect(() => {
-    import("./utils/initialFX").then((module) => {
-      if (isLoaded) {
-        setClicked(true);
-        setTimeout(() => {
-          if (module.initialFX) {
-            module.initialFX();
-          }
-          setIsLoading(false);
-        }, 900);
-      }
-    });
+    if (!isLoaded) return;
+    let alive = true;
+    setClicked(true);
+    const t3 = window.setTimeout(() => {
+      import("./utils/initialFX").then((module) => {
+        if (!alive) return;
+        if (module.initialFX) {
+          module.initialFX();
+        }
+        setIsLoading(false);
+      });
+    }, 350);
+    return () => {
+      alive = false;
+      window.clearTimeout(t3);
+    };
   }, [isLoaded, setIsLoading]);
 
   function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
@@ -62,8 +68,9 @@ const Loading = ({ percent }: { percent: number }) => {
       <div className="loading-screen">
         <div className="loading-marquee">
           <Marquee>
-            <span>&nbsp; @hasimsaudagar3 &nbsp;</span> <span>&nbsp; @hasimsaudagar3 &nbsp;</span>
-            <span>&nbsp; @hasimsaudagar3 &nbsp;</span> <span>&nbsp; @hasimsaudagar3 &nbsp;</span>
+            <span>&nbsp; MOHAMMAD HASIM • AI &amp; CYBERSECURITY &nbsp;</span>
+            <span>&nbsp; PHANTOMGRID • THREATORA • VISIONEXTRACT &nbsp;</span>
+            <span>&nbsp; FULL-STACK ENGINEERING &nbsp;</span>
           </Marquee>
         </div>
         <div
