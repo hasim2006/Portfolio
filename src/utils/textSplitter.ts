@@ -49,35 +49,42 @@ export class TextSplitter {
   private splitChars(element: Element) {
     const text = element.textContent || "";
     const chars = text.split("");
-    
-    element.innerHTML = chars
-      .map((char) => {
-        if (char === " ") {
-          return '<span class="split-char"> </span>';
-        }
-        if (char === "\n") {
-          return "<br>";
-        }
-        return `<span class="split-char">${char}</span>`;
-      })
-      .join("");
+    const fragment = document.createDocumentFragment();
 
+    for (const char of chars) {
+      if (char === "\n") {
+        fragment.appendChild(document.createElement("br"));
+        continue;
+      }
+      const span = document.createElement("span");
+      span.className = "split-char";
+      span.textContent = char;
+      fragment.appendChild(span);
+    }
+
+    element.textContent = "";
+    element.appendChild(fragment);
     this.chars.push(...Array.from(element.querySelectorAll(".split-char")));
   }
 
   private splitWords(element: Element) {
     const text = element.textContent || "";
     const words = text.split(/(\s+)/);
+    const fragment = document.createDocumentFragment();
 
-    element.innerHTML = words
-      .map((word) => {
-        if (word.trim().length === 0) {
-          return word; // Preserve whitespace
-        }
-        return `<span class="split-word">${word}</span>`;
-      })
-      .join("");
+    for (const word of words) {
+      if (word.trim().length === 0) {
+        fragment.appendChild(document.createTextNode(word));
+        continue;
+      }
+      const span = document.createElement("span");
+      span.className = "split-word";
+      span.textContent = word;
+      fragment.appendChild(span);
+    }
 
+    element.textContent = "";
+    element.appendChild(fragment);
     this.words.push(...Array.from(element.querySelectorAll(".split-word")));
   }
 
@@ -85,10 +92,15 @@ export class TextSplitter {
     const words = element.querySelectorAll(".split-word");
     words.forEach((word) => {
       const text = word.textContent || "";
-      const chars = text.split("");
-      word.innerHTML = chars
-        .map((char) => `<span class="split-char">${char}</span>`)
-        .join("");
+      const fragment = document.createDocumentFragment();
+      for (const char of text.split("")) {
+        const span = document.createElement("span");
+        span.className = "split-char";
+        span.textContent = char;
+        fragment.appendChild(span);
+      }
+      word.textContent = "";
+      word.appendChild(fragment);
       this.chars.push(...Array.from(word.querySelectorAll(".split-char")));
     });
   }
